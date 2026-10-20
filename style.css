@@ -173,6 +173,7 @@
   .padi-head span{ font-family:var(--font-mono); font-size:9.5px; letter-spacing:.06em; text-transform:uppercase; color:rgba(255,255,255,0.75); }
   .padi-tags{ display:flex; flex-wrap:wrap; gap:5px; }
   .padi-tag{ font-family:var(--font-mono); font-size:8.5px; padding:3px 7px; border-radius:999px; background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.25); color:#fff; }
+  .padi-head--pro{ margin-top:10px; }
   .qual-sq.hobby h4{ color:#fff; }
   .qual-sq.hobby h4 .ic{ background:rgba(255,255,255,0.18); color:#fff; }
   .qual-sq.hobby p{ font-size:12.5px; color:rgba(255,255,255,0.85); }
