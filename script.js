@@ -411,6 +411,13 @@ const interviewCaseStudies = [
 ];
 
 const sectors = ['All','Advertising','E-commerce & Fashion','Estates','FMCG','Telecoms'];
+const sectorIcons = {
+  'Advertising': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4a1 1 0 0 0 1 1h3l9 4V5L8 9H5a1 1 0 0 0-1 1z"/><path d="M8 15l1.2 5h2.6l-1-3.8"/><path class="accent" d="M20 9.5a4 4 0 0 1 0 5"/></svg>',
+  'E-commerce & Fashion': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1 13H4z"/><path d="M8.5 11V7a3.5 3.5 0 0 1 7 0v4"/><path class="accent" d="M9 15.5c1.6 1.8 4.4 1.8 6 0"/></svg>',
+  'Estates': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5L12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path class="accent" d="M10 20v-5.5h4V20"/></svg>',
+  'FMCG': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4H5l2.6 11.5h10.2L20 7.5H5.8"/><circle class="accent" cx="9" cy="19.3" r="1.5"/><circle class="accent" cx="16.5" cy="19.3" r="1.5"/></svg>',
+  'Telecoms': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 11.5L8 21M12 11.5L16 21M9.4 17.5h5.2"/><circle cx="12" cy="9.5" r="1.8"/><path class="accent" d="M8.3 13.2a5.2 5.2 0 0 1 0-7.4M15.7 5.8a5.2 5.2 0 0 1 0 7.4M5.6 15.9a9 9 0 0 1 0-12.8M18.4 3.1a9 9 0 0 1 0 12.8"/></svg>'
+};
 const sectorFiltersEl = document.getElementById('sectorFilters');
 const interviewGrid = document.getElementById('interviewGrid');
 
@@ -420,7 +427,7 @@ function renderInterviewCard(c, i){
   card.innerHTML = `
     <div class="cs-head">
       <div class="cs-head-left">
-        <div class="cs-index">${c.sector}</div>
+        <div class="cs-index" role="img" aria-label="${c.sector}" title="${c.sector}">${sectorIcons[c.sector] || c.sector}</div>
         <div><div class="cs-title">${c.title}</div><div class="cs-sub">${c.sub}</div></div>
       </div>
       <svg class="cs-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
